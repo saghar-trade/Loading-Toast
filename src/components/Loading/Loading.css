@@ -1,0 +1,17 @@
+.loading {
+  position: fixed; /* روی کل صفحه ثابت می‌مونه */
+  top: 0;
+  left: 0;
+  width: 100vw; /* تمام عرض صفحه */
+  height: 100vh; /* تمام ارتفاع صفحه */
+  display: flex;
+  justify-content: center; /* وسط افقی */
+  align-items: center; /* وسط عمودی */
+  background-color: #0f172a; /* رنگ پس‌زمینه دلخواه */
+  z-index: 9999; /* بالاتر از بقیه‌ی اجزا */
+}
+
+.loading img {
+  width: 180px; /* اندازه‌ی دلخواه GIF */
+  height: 180px;
+}
